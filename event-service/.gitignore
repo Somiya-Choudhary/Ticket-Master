@@ -1,0 +1,23 @@
+node_modules
+# Keep environment variables out of version control
+.env
+
+/generated/prisma
+
+# dependencies
+node_modules/
+
+# prisma engines & cache
+node_modules/.prisma/
+
+# logs
+logs/
+*.log
+
+# build output
+dist/
+
+# editor
+.vscode/
+.idea/
+
